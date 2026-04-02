@@ -136,6 +136,8 @@ header {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  max-width: 1440px;
+  margin: 0 auto;
 }
 
 .hero-title {
@@ -233,7 +235,6 @@ a {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  letter-spacing: var(--slate);
 }
 
 .our-team {
@@ -246,7 +247,6 @@ a {
   font-weight: 700;
   font-size: 36px;
   color: var(--navyblue);
-  font-style: bold;
   line-height: 1.11;
   letter-spacing: 0.02em;
   text-align: center;
@@ -434,4 +434,43 @@ a {
   gap: 16px;
   list-style: none;
   padding: 0;
+}
+
+.footer-social-icon,
+.team-social-icon {
+  width: 24px;
+  height: 24px;
+  fill: #ffffff;
+}
+
+.footer-social-link,
+.team-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--iris);
+  border-radius: 50%;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.team-social-link {
+  width: 40px;
+  height: 40px;
+}
+
+.team-social-link:hover,
+.team-social-link:focus {
+  background-color: var(--ocean);
+}
+
+.footer-social-link {
+  width: 44px;
+  height: 44px;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: #31d0aa;
 }
